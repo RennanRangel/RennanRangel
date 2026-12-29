@@ -6,7 +6,7 @@
 
 <br>
 
-<em><strong>Técnico em Desenvolvimento de Sistemas - SENAI BA</strong><em>
+<em><strong>Técnico em Desenvolvimento de Sistemas - SENAI BA | Graduando em ADS na Unijorge</strong><em>
 
 <br>
 
@@ -15,19 +15,19 @@
   <em><strong>Sobre Mim</strong></e>
   <br><br>
   <em>
-  Sou um desenvolvedor Front-End formado em <strong>Técnico em Desenvolvimento de Sistemas</strong> pelo <strong>SENAI</strong>, com familiaridade em conceitos de Back-End. Foco minha evolução no ecossistema do React.js, aplicando componentização modular, código limpo e alta performance. Essa visão facilita a integração de APIs RESTful e me dá uma compreensão clara do fluxo de desenvolvimento web.  </em> 
+  Sou um desenvolvedor Front-End, <strong>técnico em Desenvolvimento de Sistemas</strong> pelo <strong>SENAI BA</strong> e graduando em <strong>Análise e Desenvolvimento de Sistemas</strong> na <strong>Unijorge</strong>, com familiaridade em conceitos de Back-End. Foco minha evolução no ecossistema do React.js, aplicando componentização modular, código limpo e alta performance. Essa visão facilita a integração de APIs RESTful e me dá uma compreensão clara do fluxo de desenvolvimento web.  </em> 
 </div>
 </div>
 <br>
 
-### <em>Languages:</e>
+### <em>Linguagens:</e>
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=000000&labelColor=61DAFB)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000&labelColor=F7DF1E)&nbsp;
 
 
 <br>
 
-### <em>Tools:<em>
+### <em>Ferramentas:<em>
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=ffffff&labelColor=007ACC)&nbsp;
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)&nbsp;
 
@@ -36,7 +36,7 @@
 
 <br>
 
-### <em>Other knowledge:<em>
+### <em>Outros conhecimentos:<em>
 ![HTML5](https://img.shields.io/badge/-HTML5-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000)
 ![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css3&logoColor=white&labelColor=000000)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=000000)&nbsp;
@@ -45,8 +45,11 @@
 
 
 
-##
-![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
+### <em>Projeto em destaque:<em>
+
+**[TravelSys](https://github.com/RennanRangel/TravelSys)** — sistema acadêmico de agência de viagens com HTML5, CSS3, JavaScript, Bootstrap, localStorage, dashboard e CRUDs.
+
+## ![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-5c1bf5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5c1bf5)](https://www.linkedin.com/in/rennan-rangel/)
 [![Gmail](https://img.shields.io/badge/-Gmail-5c1bf5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=5c1bf5)](mailto:rennano965@gmail.com)
 
@@ -58,11 +61,7 @@
 
 
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake.svg">
-</picture>
+
 
 
  <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
