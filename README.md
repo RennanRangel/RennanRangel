@@ -44,20 +44,6 @@
 
 
 
-## Tecnologias mais utilizadas
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8&theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8">
-    <img alt="Linguagens mais utilizadas por RennanRangel" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true&theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true">
-    <img alt="Estatísticas do GitHub de RennanRangel" src="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true">
-  </picture>
-</div>
 
 ## ![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-5c1bf5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5c1bf5)](https://www.linkedin.com/in/rennan-rangel/)
@@ -65,9 +51,6 @@
 
 
 <br><br>
-
-
-
 
 
 
