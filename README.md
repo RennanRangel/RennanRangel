@@ -56,13 +56,6 @@
 
 
 
-
-
-
- <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
-
-
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake-dark.svg">
@@ -70,3 +63,10 @@
     <img alt="Animação da cobrinha das contribuições de RennanRangel" src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+
+
+ <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
+
+
+
+
