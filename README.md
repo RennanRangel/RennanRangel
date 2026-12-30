@@ -47,6 +47,8 @@
 
 ## Tecnologias mais utilizadas
 
+<br>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8&theme=github_dark" />
