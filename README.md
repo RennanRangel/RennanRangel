@@ -24,32 +24,41 @@
 
 <br>
 
-### <em>Linguagens:</e>
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=000000&labelColor=61DAFB)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000&labelColor=F7DF1E)&nbsp;
+## Tecnologias e Ferramentas
 
+<div align="left">
+  <strong>Linguagens:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
+  <br><br>
+  <strong>Ferramentas:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
+  <br><br>
+  <strong>Outros:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite"/>
+</div>
 
 <br>
-
-### <em>Ferramentas:<em>
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=ffffff&labelColor=007ACC)&nbsp;
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)&nbsp;
-
-![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&logoColor=ffffff&labelColor=000000)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&labelColor=000000)&nbsp;
-
-<br>
-
-### <em>Outros conhecimentos:<em>
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000)
-![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css3&logoColor=white&labelColor=000000)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000000?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=000000)&nbsp;
 
 ## Tecnologias mais utilizadas
 
 <div align="left">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais utilizadas"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RennanRangel&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=7" alt="Linguagens mais utilizadas"/>
+  &nbsp;
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true" alt="Estatísticas do GitHub"/>
 </div>
 
 <br>
@@ -68,7 +77,7 @@
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg" alt="Snake"/>
+  <img src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg" alt="Cobrinha de contribuições"/>
 </div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
