@@ -6,53 +6,77 @@
 
 <br>
 
-<em><strong>Técnico em Desenvolvimento de Sistemas - SENAI BA | Graduando em ADS na Unijorge</strong></em>
+<em><strong>Técnico em Desenvolvimento de Sistemas - SENAI BA | Graduando em ADS na Unijorge</strong></em> 
 
 <br>
 
 <div align="left">
-<div style="border: 2px solid #F82A94; border-radius: 10px; padding: 20px; max-width: 800px;">
-<em><strong>Sobre Mim</strong></em>
-<br><br>
-<em>
-Sou desenvolvedor front-end, <strong>técnico em Desenvolvimento de Sistemas</strong> pelo <strong>SENAI BA</strong> e graduando em <strong>Análise e Desenvolvimento de Sistemas</strong> na <strong>Unijorge</strong>, morando em <strong>Camaçari/BA</strong>. Meu foco é construir interfaces modernas com <strong>React</strong> e <strong>JavaScript</strong>, valorizando componentização, código limpo, performance, responsividade e integração com APIs REST. Também tenho familiaridade com back-end, SQL e bancos de dados relacionais, o que me ajuda a compreender o fluxo completo de uma aplicação web. Busco uma oportunidade de estágio em desenvolvimento, presencial em Camaçari/Salvador, híbrido ou remoto.
-</em>
+  <div style="border: 2px solid #F82A94; border-radius: 10px; padding: 20px; max-width: 800px;">
+    <em><strong>Sobre Mim</strong></em>
+    <br><br>
+    <em>
+      Sou desenvolvedor front-end, <strong>técnico em Desenvolvimento de Sistemas</strong> pelo <strong>SENAI</strong> e atualmente graduando em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Unijorge</strong>.  
+      Tenho experiência com <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>TypeScript</strong> e <strong>React</strong>, além de trabalhar com <strong>APIs REST</strong> e ferramentas modernas como <strong>Git</strong>, <strong>GitHub</strong> e <strong>Vite</strong>.  
+      Busco minha primeira oportunidade na área de tecnologia, com foco em criar interfaces modernas, funcionais e centradas no usuário, sempre aprendendo e evoluindo continuamente.
+    </em>
+  </div>
 </div>
-</div>
+
 <br>
 
-<br><br>
+## Tecnologias e Ferramentas
+
+<div align="left">
+  <strong>Linguagens:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
+  <br><br>
+  <strong>Ferramentas:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
+  <br><br>
+  <strong>Outros:</strong><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite"/>
+</div>
+
+<br>
 
 ## Tecnologias mais utilizadas
 
+<div align="left">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RennanRangel&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub"/>
+</div>
+
 <br>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8&theme=github_dark" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8" alt="Linguagens mais utilizadas por RennanRangel" width="340" />
-  </picture>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/?username=RennanRangel&show_icons=true&theme=github_dark" />
-    <img src="https://github-stats-extended.vercel.app/api/?username=RennanRangel&show_icons=true" alt="Estatísticas do GitHub de RennanRangel" width="390" />
-  </picture>
-</p>
+## Contatos
 
-<br><br>
+<div align="left">
+  <a href="https://www.linkedin.com/in/rennan-rangel" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:rennanrangel.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</div>
 
-## ![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-5c1bf5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5c1bf5)](https://www.linkedin.com/in/rennan-rangel/)
-[![Gmail](https://img.shields.io/badge/-Gmail-5c1bf5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=5c1bf5)](mailto:rennano965@gmail.com)
-
-<br><br>
+<br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg">
-    <img alt="Animação da cobrinha das contribuições de RennanRangel" src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg" alt="Snake"/>
 </div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
