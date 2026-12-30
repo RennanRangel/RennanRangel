@@ -21,12 +21,6 @@ Sou desenvolvedor front-end, <strong>técnico em Desenvolvimento de Sistemas</st
 </div>
 <br>
 
-### <em>Tecnologias:</em>
-
-**Front-End:** React | JavaScript | HTML5 | CSS3 | Bootstrap | Interfaces Responsivas<br>
-**Back-End e dados:** APIs REST | SQL | Bancos de Dados Relacionais | Java | C#<br>
-**Ferramentas:** Git | GitHub | VS Code | Vite | Figma
-
 <br><br>
 
 ## Tecnologias mais utilizadas
