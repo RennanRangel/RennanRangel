@@ -45,6 +45,20 @@
 <br><br>
 
 
+## Tecnologias mais utilizadas
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8&theme=github_dark" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=8" alt="Linguagens mais utilizadas por RennanRangel" width="340" />
+  </picture>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true&theme=github_dark" />
+    <img src="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true" alt="Estatísticas do GitHub de RennanRangel" width="390" />
+  </picture>
+</p>
+
 ## ![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-5c1bf5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5c1bf5)](https://www.linkedin.com/in/rennan-rangel/)
 [![Gmail](https://img.shields.io/badge/-Gmail-5c1bf5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=5c1bf5)](mailto:rennano965@gmail.com)
