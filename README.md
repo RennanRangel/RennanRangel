@@ -56,9 +56,9 @@
 ## Tecnologias mais utilizadas
 
 <div align="left">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=7" alt="Linguagens mais utilizadas"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RennanRangel&layout=compact&langs_count=7&theme=github_dark" alt="Linguagens mais utilizadas"/>
   &nbsp;
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true" alt="Estatísticas do GitHub"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=RennanRangel&show_icons=true&theme=github_dark" alt="Estatísticas do GitHub"/>
 </div>
 
 <br>
@@ -77,7 +77,7 @@
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake.svg" alt="Cobrinha de contribuições"/>
+  <img src="https://raw.githubusercontent.com/RennanRangel/RennanRangel/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha de contribuições"/>
 </div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5c1bf5&height=120&section=footer"/>
