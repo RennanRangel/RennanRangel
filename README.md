@@ -59,6 +59,8 @@
   </picture>
 </p>
 
+<br><br>
+
 ## ![Me contate](https://img.shields.io/badge/-Me%20Contate%20:-000000?style=for-the-badge&labelColor=000000)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-5c1bf5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5c1bf5)](https://www.linkedin.com/in/rennan-rangel/)
 [![Gmail](https://img.shields.io/badge/-Gmail-5c1bf5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=5c1bf5)](mailto:rennano965@gmail.com)
